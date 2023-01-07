@@ -11,7 +11,7 @@ Post-Start checks should involve adding the local TACAN to your aircraft.
 
 ***
 
-**Basic Departures (Line up, depart, 5 mile DME)**
+### Basic Departures (Line up, depart, 5 mile DME)
 Line up in pairs. Determine who is takeoff lead. 
 Both signal GTG (Good to Go).
 Lead: Hold brakes, run engines up to 80%, call "Brakes 80"
