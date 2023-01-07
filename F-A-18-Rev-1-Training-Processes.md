@@ -18,8 +18,9 @@ Post-Start checks should involve adding the local TACAN to your aircraft.
 _<Both signal GTG (Good to Go)>_  
 
 **Lead:** Hold brakes, run engines up to 80%, call "Brakes 80"  
-**Wing:** "Brakes 80"  
-**Lead:** "Brakes, Brakes, Brakes" On the third "Brakes", engage takeoff throttle and release brake. Hold on runway bearing @ 500 AGL for 5 miles, 300kts.  
+**Wing:** "Brakes 80" <or> "X" (Whichever your number in the flight, "2")
+**Lead:** "Brakes, Brakes, Brakes"  
+On the third "Brakes", engage takeoff throttle and release brake. Hold on runway bearing @ 500 AGL for 5 miles, 300kts.  
 
 _<As soon as "Brakes, Brakes, Brakes" is heard, the 2nd group to take off should start rolling. This should create a natural 10-15 sec delay needed for the air to calm down.>_
 ***
