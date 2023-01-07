@@ -18,7 +18,7 @@ Post-Start checks should involve adding the local TACAN to your aircraft.
 _<Both signal GTG (Good to Go)>_  
 
 **Lead:** Hold brakes, run engines up to 80%, call "Brakes 80"  
-**Wing:** "Brakes 80" <or> "X" (Whichever your number in the flight, "2")
+**Wing:** "Brakes 80" <or> "X" (Whichever your number in the flight, "2")  
 **Lead:** "Brakes, Brakes, Brakes"   
 On the third "Brakes", engage takeoff throttle and release brake. Hold on runway bearing @ 500 AGL for 5 miles, 300kts.  
 
