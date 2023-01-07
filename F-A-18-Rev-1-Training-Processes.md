@@ -1,8 +1,8 @@
-**Definitions: **
-_What is DME? _
+## Definitions:
+What is DME?
 DME stands for "Distance Measuring Equipment" and can be VOR, TACAN or any other method of ranging. Typically when referring to a recovery location it will be a TACAN reading.
 
-_How do I do that? _
+How do I do that?
 Post-Start checks should involve adding the local TACAN to your aircraft. 
 
 ***
