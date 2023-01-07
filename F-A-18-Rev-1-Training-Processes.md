@@ -16,11 +16,12 @@ Post-Start checks should involve adding the local TACAN to your aircraft.
 * * Determine who is takeoff lead.   
 
 _<Both signal GTG (Good to Go)>_
-* Lead: Hold brakes, run engines up to 80%, call "Brakes 80"
-* Wing: "Brakes 80"
-* Lead: "Brakes, Brakes, Brakes" On the third "Brakes", engage takeoff throttle and release brake. Hold on runway bearing @ 500 AGL for 5 miles, 300kts. 
-* <As soon as "Brakes, Brakes, Brakes" is heard, the 2nd group to take off should start rolling. This should create a natural 10-15 sec delay needed for the air to calm down.>
+Lead: Hold brakes, run engines up to 80%, call "Brakes 80"
+Wing: "Brakes 80"
+Lead: "Brakes, Brakes, Brakes" On the third "Brakes", engage takeoff throttle and release brake. Hold on runway bearing @ 500 AGL for 5 miles, 300kts.   
+<As soon as "Brakes, Brakes, Brakes" is heard, the 2nd group to take off should start rolling. This should create a natural 10-15 sec delay needed for the air to calm down.>
 ***
+
 The "Rejoin" (with Flight) (Datalink and TACAN)
 As a part of pre-start, your Datalink (Both Link 4 and Link 16) should be turned on. This combined with the SA page and JHMCS should make it easy to find your flight. 
 You can also change your TACAN to yardstick with your lead. As briefed, the lead should have a TACAN designation. For the F/A-18 the range is limited so it is best to plug lead as 126X A/A and the rest of the flight tune 63X. This will allow for distancing to the lead.
